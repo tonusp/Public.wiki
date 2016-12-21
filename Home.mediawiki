@@ -1,4 +1,4 @@
-# Welcome to the Public wiki!
+! Welcome to the Public wiki!
 
 This is the first page of the wiki on my Public GitHub repository.
 
